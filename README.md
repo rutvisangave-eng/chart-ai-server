@@ -1,0 +1,2 @@
+# chart-ai-server
+Trading 
